@@ -1,0 +1,11 @@
+/.venv/
+/runs/
+/data/*
+!/data/README.md
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+*.pgpass
+*.tsv
+*.joblib
